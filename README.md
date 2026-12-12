@@ -6,7 +6,7 @@
 > If you change the policy, update **both** the hosted page and this file so they stay in sync.
 
 Application: **B2B Order** • Provided by **B2B Hardware Connect**
-Last updated: 9 July 2026 • Policy version: 2026-07-09
+Last updated: 12 December 2026 • Policy version: 2026-12-12
 
 This Privacy Policy explains how **B2B Hardware Connect** ("we", "us", "our") collects, uses, and protects your information when you use the **B2B Order** mobile application (the "App"). The App is a business-to-business ordering tool that lets approved buyers browse products and place orders. By using the App, you agree to the practices described below.
 
